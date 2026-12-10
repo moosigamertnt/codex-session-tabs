@@ -1,0 +1,101 @@
+{
+  "name": "codex-session-tabs",
+  "displayName": "Session Tabs Companion",
+  "description": "Browse local Codex sessions, find unread replies, and check your usage limits in VS Code.",
+  "version": "0.3.1",
+  "publisher": "aliaghasizadeh",
+  "icon": "images/icon.png",
+  "engines": {
+    "vscode": "^1.96.2"
+  },
+  "extensionKind": ["ui"],
+  "files": [
+    "extension.js",
+    "history.js",
+    "usage.js",
+    "sessions.svg",
+    "media/",
+    "images/icon.png"
+  ],
+  "keywords": ["codex", "sessions", "usage", "unread", "tabs"],
+  "categories": [
+    "Other"
+  ],
+  "main": "./extension.js",
+  "extensionDependencies": [
+    "openai.chatgpt"
+  ],
+  "activationEvents": [
+    "onView:codexSessionTabs.sessions",
+    "onStartupFinished",
+    "onCommand:codexSessionTabs.syncTabs"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "Session Tabs Companion",
+      "properties": {
+        "codexSessionTabs.language": {
+          "type": "string",
+          "enum": ["auto", "en", "fa"],
+          "default": "auto",
+          "scope": "application",
+          "description": "Panel language. Auto uses Persian for a Persian VS Code interface and English otherwise."
+        }
+      }
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "codexSessionTabs",
+          "title": "Session Tabs",
+          "icon": "sessions.svg"
+        }
+      ]
+    },
+    "views": {
+      "codexSessionTabs": [
+        {
+          "id": "codexSessionTabs.sessions",
+          "name": "Sessions",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "codexSessionTabs.open",
+        "title": "Session Tabs: Open Session"
+      },
+      {
+        "command": "codexSessionTabs.refresh",
+        "title": "Session Tabs: Refresh",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "codexSessionTabs.new",
+        "title": "Session Tabs: New Session",
+        "icon": "$(plus)"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "codexSessionTabs.open",
+          "when": "false"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "codexSessionTabs.new",
+          "when": "view == codexSessionTabs.sessions",
+          "group": "navigation"
+        },
+        {
+          "command": "codexSessionTabs.refresh",
+          "when": "view == codexSessionTabs.sessions",
+          "group": "navigation"
+        }
+      ]
+    }
+  }
+}
