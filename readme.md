@@ -2,6 +2,10 @@
 
 Find your local Codex sessions, see which replies are unread, and check when your usage resets from a single sidebar in VS Code. This extension is independently maintained.
 
+![Session Tabs Companion preview showing Codex usage limits and session status filters](images/preview.png)
+
+*Illustrative preview with demo data, based on the extension’s sidebar layout.*
+
 ## Get started
 
 1. Use desktop VS Code 1.96.2 or later with the [official Codex extension](https://marketplace.visualstudio.com/items?itemName=openai.chatgpt) enabled.
