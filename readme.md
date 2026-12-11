@@ -2,6 +2,10 @@
 
 Find your local Codex sessions, see which replies are unread, and check when your usage resets from a single sidebar in VS Code. This extension is independently maintained.
 
+**[Download v0.3.1 (.vsix)](https://github.com/moosigamertnt/codex-session-tabs/releases/download/v0.3.1/mostafayousefi.codex-session-tabs-0.3.1.vsix)** · [Release notes and installation guide](https://github.com/moosigamertnt/codex-session-tabs/releases/tag/v0.3.1)
+
+In VS Code, open Extensions → **Install from VSIX…** and select the downloaded file.
+
 ![Session Tabs Companion preview showing Codex usage limits and session status filters](images/preview.png)
 
 *Illustrative preview with demo data, based on the extension’s sidebar layout.*
