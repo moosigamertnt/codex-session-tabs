@@ -2,7 +2,7 @@
 
 Find your local Codex sessions, see which replies are unread, and check when your usage resets from a single sidebar in VS Code. This extension is independently maintained.
 
-**[Download v0.3.1 (.vsix)](https://github.com/moosigamertnt/codex-session-tabs/releases/download/v0.3.1/mostafayousefi.codex-session-tabs-0.3.1.vsix)** · [Release notes and installation guide](https://github.com/moosigamertnt/codex-session-tabs/releases/tag/v0.3.1)
+**[Download v0.3.2 (.vsix)](https://github.com/moosigamertnt/codex-session-tabs/releases/download/v0.3.2/mostafayousefi.codex-session-tabs-0.3.2.vsix)** · [Release notes and installation guide](https://github.com/moosigamertnt/codex-session-tabs/releases/tag/v0.3.2)
 
 In VS Code, open Extensions → **Install from VSIX…** and select the downloaded file.
 
@@ -32,3 +32,10 @@ Choose **English**, **فارسی**, or **Auto** at the top of the panel. English
 - This release was tested on macOS with desktop VS Code and the official Codex extension. VS Code for the Web and remote Codex runtimes are outside that test coverage.
 
 If a new Codex editor shows **Codex could not start** after you immediately switch to another tab, close the failed editor and open a new one. Give the official editor time to load before switching tabs.
+
+## Copyright and permissions
+
+Copyright © 2026 mostafayousefi. All rights reserved. Official downloads are
+available from this repository for personal use. Share the GitHub link.
+Redistribution requires written permission, subject to applicable law and
+the GitHub Terms of Service. See [LICENSE.md](LICENSE.md).

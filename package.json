@@ -4,6 +4,7 @@
   "description": "Browse local Codex sessions, find unread replies, and check your usage limits in VS Code.",
   "version": "0.3.2",
   "publisher": "mostafayousefi",
+  "license": "SEE LICENSE IN LICENSE.md",
   "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.96.2"
