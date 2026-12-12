@@ -2,8 +2,8 @@
   "name": "codex-session-tabs",
   "displayName": "Session Tabs Companion",
   "description": "Browse local Codex sessions, find unread replies, and check your usage limits in VS Code.",
-  "version": "0.3.1",
-  "publisher": "aliaghasizadeh",
+  "version": "0.3.2",
+  "publisher": "mostafayousefi",
   "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.96.2"
